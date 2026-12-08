@@ -17,7 +17,6 @@
 
 - Cybersécurité & analyse systèmes
 - Apprentissage via plateformes CTF
-- Membre de [CaenHackYou](https://caenhackyou.fr/), association cyber à Caen
 
 ---
 
